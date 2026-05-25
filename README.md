@@ -89,3 +89,5 @@ To run the project locally, follow these steps:
 
 ```bash
 python -m venv venv
+
+🎬 **Watch the demo video: https://drive.google.com/file/d/1VMelTU7tQpUztw4V6EDHTbrRGjAHSytT/view?usp=drive_link
